@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare - Sog'liqni Saqlash Markazi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <span><i class="fas fa-phone"></i> Tezkor yordam: 103</span>
+                <span><i class="fas fa-clock"></i> Ish vaqti: 24/7</span>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><i class="fas fa-heartbeat"></i> Med<span>Care</span></h1>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Bosh sahifa</a></li>
+                    <li><a href="#services">Xizmatlar</a></li>
+                    <li><a href="#doctors">Shifokorlar</a></li>
+                    <li><a href="#departments">Bo'limlar</a></li>
+                    <li><a href="#contact">A'loqa</a></li>
+                </ul>
+                <a href="#appointment" class="btn-primary">Qabulga yozilish</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Sog'lig'ingiz - Bizning_priorityetimiz</h1>
+            <p>Eng yaxshi shifokorlar va zamonaviy uskunalar bilan sizga eng sifatli tibbiy xizmat ko'rsatamiz.</p>
+            <div class="hero-buttons">
+                <a href="#appointment" class="btn-primary">Qabulga yozilish</a>
+                <a href="#services" class="btn-secondary">Xizmatlar</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🏥</div>
+                    <h3>Zamonaviy Klinika</h3>
+                    <p>Eng yangi texnologiyalar va uskunalar</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">👨‍⚕️</div>
+                    <h3>Tajribali Shifokorlar</h3>
+                    <p>Yuqori malakali mutaxassislar</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🕐</div>
+                    <h3>24/7 Xizmat</h3>
+                    <p>Har doim va hamma joyda</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💊</div>
+                    <h3>Dorixona</h3>
+                    <p>Barcha dori vositalari mavjud</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Bizning Xizmatlar</h2>
+            <div class="services-grid" id="servicesGrid"></div>
+        </div>
+    </section>
+
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <h2 class="section-title">Bizning Shifokorlar</h2>
+            <div class="doctors-grid" id="doctorsGrid"></div>
+        </div>
+    </section>
+
+    <section class="departments" id="departments">
+        <div class="container">
+            <h2 class="section-title">Bo'limlar</h2>
+            <div class="departments-grid" id="departmentsGrid"></div>
+        </div>
+    </section>
+
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <div class="appointment-content">
+                <h2>Qabulga Yozilish</h2>
+                <p>Onlayn tarzda qabulga yoziling va vaqtingizni tejating</p>
+                <form class="appointment-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Ismingiz" required>
+                        <input type="tel" placeholder="Telefon raqamingiz" required>
+                    </div>
+                    <div class="form-row">
+                        <select required>
+                            <option value="">Shifokorni tanlang</option>
+                            <option value="terapevt">Terapevt</option>
+                            <option value="kardiolog">Kardiolog</option>
+                            <option value="nevrolog">Nevrolog</option>
+                            <option value="dermatolog">Dermatolog</option>
+                        </select>
+                        <input type="date" required>
+                    </div>
+                    <textarea placeholder="Shikoyat yozing..." rows="4"></textarea>
+                    <button type="submit" class="btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="number">15+</span>
+                    <span class="label">Yillik Tajriba</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">50+</span>
+                    <span class="label">Shifokorlar</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">10000+</span>
+                    <span class="label">Mamnun Bemorlar</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">24/7</span>
+                    <span class="label">Xizmat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Bemorlar Fikrlari</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Juda yaxshi klinika. Shifokorlar juda e'tiborli va malakali. tavsiya etaman!"</p>
+                    <div class="user">
+                        <div class="avatar">👨</div>
+                        <div>
+                            <h4>Azamat</h4>
+                            <span>Bemor</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"O'g'limning operatsiyasi muvaffaqiyatli o'tdi. Hammaga rahmat!"</p>
+                    <div class="user">
+                        <div class="avatar">👩</div>
+                        <div>
+                            <h4>Malika</h4>
+                            <span>Ona</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Eng yaxshi tibbiy xizmat. Har doim qayta kelishga tayyorman."</p>
+                    <div class="user">
+                        <div class="avatar">👨</div>
+                        <div>
+                            <h4>Bahodir</h4>
+                            <span>Bemor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-heartbeat"></i> Med<span>Care</span></h3>
+                    <p>Eng yaxshi tibbiy xizmat ko'rsatuvchi klinika. Sog'lig'ingiz - bizning burchimiz.</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Toshkent, Shota Rustaveli ko'chasi 12</p>
+                        <p><i class="fas fa-phone"></i> +998 90 123-45-67</p>
+                        <p><i class="fas fa-envelope"></i> info@medcare.uz</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Bo'limlar</h4>
+                    <a href="#">Terapevtika</a>
+                    <a href="#">Kardiologiya</a>
+                    <a href="#">Nevrologiya</a>
+                    <a href="#">Pediatriya</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Foydali</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Dorixona</a>
+                    <a href="#">Labaratoriya</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Ijtimoiy tarmoqlar</h4>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 MedCare. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
